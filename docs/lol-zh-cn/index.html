@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#091722">
+<title>美服 LOL 怎么改成简体中文？Windows 和 Mac 图解 · 星桥知识库</title>
+<meta name="description" content="先试 Riot 客户端的语言设置。没有简体中文时，按 Windows 或 Mac 的步骤找到配置文件，对照图修改三处，学会处理更新卡住和恢复原语言。">
+<link rel="canonical" href="https://yh5529.github.io/Starbridge/lol-zh-cn/">
+<link rel="icon" href="../star.png">
+<link rel="stylesheet" href="../theme.css">
+<link rel="stylesheet" href="guide.css">
+<script src="guide.js" defer></script>
+</head>
+<body>
+<header>
+  <nav class="wrap" aria-label="星桥">
+    <a class="brand" href="../"><img src="../star.png" alt="" width="42" height="42">星桥 <span>Starbridge</span></a>
+    <div class="links"><a href="../">返回首页</a><a href="../#download">下载星桥 ↓</a></div>
+  </nav>
+</header>
+<main>
+  <div class="sky">
+    <div class="wrap mast">
+      <div>
+        <p class="label">✦　星桥知识库　／　客户端设置</p>
+        <h1>美服 LOL 改成<em>简体中文</em></h1>
+        <p class="lead">只改语言，保留美服账号。无需安装星桥。</p>
+      </div>
+      <div class="translation" aria-hidden="true"><span>EN</span><span>简</span></div>
+    </div>
+  </div>
+  <div class="wrap layout">
+    <aside><nav aria-label="教程目录">
+      <a href="#client">先试游戏设置</a>
+      <a href="#file">找到配置文件</a>
+      <a href="#edit">修改三个位置</a>
+      <a href="#check">重启并检查</a>
+      <a href="#help">排错与恢复</a>
+    </nav></aside>
+    <article>
+      <section id="client">
+        <h2><span>1</span>先试游戏自带的语言设置</h2>
+        <p>打开 <strong>Riot Client</strong>，进入 <strong>Settings（设置）</strong>。选 <strong>League of Legends</strong>，找到游戏语言（Game Language）。</p>
+        <p>如果列表里有 <strong>简体中文（Chinese Simplified）</strong>，选中它，等更新完成后重开游戏。大厅已经显示简体中文，就可以开玩了。</p>
+        <div class="hint"><strong>列表里只有繁体中文，或没有中文？</strong> 继续下面的手动方法。它来自玩家经验，客户端更新后可能失效。请先备份。</div>
+      </section>
+      <section id="file">
+        <h2><span>2</span>退出客户端，找到并备份文件</h2>
+        <div class="platform" role="group" aria-label="选择游戏所在的电脑系统" hidden>
+          <button type="button" data-os="windows" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M1 1h10v10H1zm12 0h10v10H13zM1 13h10v10H1zm12 0h10v10H13z"/></svg>Windows</button>
+          <button type="button" data-os="mac" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4m-5 0h10"/></svg>Mac</button>
+        </div>
+        <div class="windows">
+          <p><b>Windows</b>　退出游戏，再到任务栏右下角的托盘里右键 Riot Client，选择「退出」。按 <kbd>Win + R</kbd>，粘贴下面的文件夹路径，按回车。</p>
+          <div class="snippet"><code id="win-path">%ProgramData%\Riot Games\Metadata\league_of_legends.live</code><button data-copy="win-path" hidden>复制路径</button></div>
+        </div>
+        <div class="mac">
+          <p><b>Mac</b>　分别切到游戏和 Riot Client，按 <kbd>⌘ + Q</kbd> 退出。打开访达（Finder），按 <kbd>⌘ + Shift + G</kbd>，粘贴下面的文件夹路径，按回车。</p>
+          <div class="snippet"><code id="mac-path">/Users/Shared/Riot Games/Metadata/league_of_legends.live</code><button data-copy="mac-path" hidden>复制路径</button></div>
+        </div>
+        <p>找到下面这个文件。<strong>先复制一份到桌面作为备份</strong>，接下来只编辑原文件。</p>
+        <div class="snippet filename"><code id="filename">league_of_legends.live.product_settings.yaml</code><button data-copy="filename" hidden>复制文件名</button></div>
+        <p class="subtle">找不到？先让正式服完成一次安装和更新，打开过游戏后再退出重试。仍找不到就先停下，不要自己新建文件。</p>
+      </section>
+      <section id="edit">
+        <h2><span>3</span>打开原文件，只改这三处</h2>
+        <p class="windows"><b>Windows</b>　右键文件，选「打开方式 → 记事本」。按 <kbd>Ctrl + F</kbd> 查找下面的字段。</p>
+        <p class="mac"><b>Mac</b>　右键文件，选「打开方式 → 文本编辑」。在「编辑 → 替换」中关掉「智能引号」，按 <kbd>⌘ + F</kbd> 查找下面的字段。</p>
+        <p>目标语言代码是 <code id="locale">zh_CN</code>。<button data-copy="locale" hidden>复制代码</button></p>
+        <p>图中只摘出了相关行，<strong>不要整段覆盖原文件</strong>。</p>
+        <div class="sample" role="group" aria-label="修改后的 YAML 局部示意，标号对应下方说明">
+          <div class="sample-head"><span>修改后 · 局部示意</span><span>高亮处是改动</span></div>
+          <div class="sample-lines"><code>locale_data:</code>
+            <code>    available_locales:</code>
+            <code>    - "en_US"</code>
+            <code>    - "zh_TW"</code>
+            <code class="change">    <mark>- "zh_CN"</mark><i aria-hidden="true">A</i></code>
+            <code class="change">    default_locale: <mark>"zh_CN"</mark><i aria-hidden="true">B</i></code>
+            <code>settings:</code>
+            <code class="change">    locale: <mark>"zh_CN"</mark><i aria-hidden="true">C</i></code>
+          </div>
+        </div>
+        <ol class="changes">
+          <li><strong>把简中加入语言列表。</strong> 在 <code>locale_data</code> 下找到 <code>available_locales</code>，在最后一项下面加一行 <code>- "zh_CN"</code>，短横线与上一行对齐。已有这项就跳过，其他语言都保留。</li>
+          <li><strong>改默认语言。</strong> 找到 <code>default_locale</code>，把引号里的原值改成 <code>zh_CN</code>。</li>
+          <li><strong>改当前语言。</strong> 找到 <code>settings</code> 下单独的 <code>locale</code>，同样改成 <code>zh_CN</code>。</li>
+        </ol>
+        <p class="subtle">原值可能是 <code>en_US</code> 或 <code>zh_TW</code>。别用「全部替换」。保留原有空格和英文直引号，不要用 Tab。字段对不上时先关闭文件，放弃修改。</p>
+      </section>
+      <section id="check">
+        <h2><span>4</span>保存，重开游戏看大厅</h2>
+        <p><span class="windows">Windows 按 <kbd>Ctrl + S</kbd>。</span><span class="mac">Mac 按 <kbd>⌘ + S</kbd>。</span>确认文件名仍以 <code>.yaml</code> 结尾，没有多出 <code>.txt</code> 或 <code>.rtf</code>。</p>
+        <p><strong>第一次启动先别锁文件。</strong> 打开 Riot Client，让游戏完成更新和语言资源下载。如果字体显示异常，等下载完成后彻底退出，再启动一次。</p>
+        <div class="success"><strong>怎么知道改好了？</strong> 看大厅里的「主页」「经典模式」或「云顶之弈」。如果这些已经是简体字，就不必再改。个别按钮如 <code>PLAY</code> 可能仍是英文。</div>
+      </section>
+      <section id="help">
+        <h2>排错与恢复</h2>
+        <details>
+          <summary>重启后又变回英文或繁体，怎么办？</summary>
+          <p>先等更新结束，完全退出游戏和 Riot Client，重新核对 A、B、C 三处。若设置确实被改回，才尝试在保存后临时限制这一个文件的写入。</p>
+          <p class="windows"><b>Windows</b>　右键该文件，打开「属性 → 常规」，勾选「只读」，点「应用」。</p>
+          <p class="mac"><b>Mac</b>　在访达选中该文件，按 <kbd>⌘ + I</kbd> 打开「显示简介」，在「通用」中勾选「已锁定」。</p>
+          <p>只处理这个文件。如果仍然重置，请先看下一条，不要锁定整个目录。</p>
+        </details>
+        <details>
+          <summary>只读后仍然重置，还能怎么办？</summary>
+          <p>这是可选的进阶做法，可能影响更新。先退出两个客户端，截屏记下这个文件的原权限。对权限设置不熟悉，建议跳过这一步。</p>
+          <p class="windows"><b>Windows</b>　右键原文件，选「属性 → 安全 → 编辑」。如果列表里有你当前的用户名，可选中它，仅勾选「写入」对应的「拒绝」，应用后再试。撤销时仅取消你刚加的「拒绝」。</p>
+          <p class="mac"><b>Mac</b>　选中原文件，按 <kbd>⌘ + I</kbd>，取消「已锁定」。展开「共享与权限」，如果有你的用户名，可以暂时把自己的权限改为「只读」，再勾选「已锁定」。撤销时先取消锁定，再按截图恢复。</p>
+          <p>找不到自己的用户名，或选项不可编辑，就停在这里。请保留系统、用户组和其他账号的原权限。下次更新前先撤销限制。</p>
+        </details>
+        <details>
+          <summary>更新卡住、无法写入，或游戏打不开？</summary>
+          <p>完全退出两个客户端。<span class="windows">Windows 在文件属性中取消「只读」。</span><span class="mac">Mac 在「显示简介」中取消「已锁定」。</span>如果以前另外改过写入权限，也要恢复原权限。重开 Riot Client，等更新完成后再检查语言。</p>
+          <p>若仍打不开，先按下一条恢复备份，再试一次。Mac 实测遇到过锁定阻止更新，解锁完成更新后才正常进入大厅。</p>
+        </details>
+        <details>
+          <summary>想换回英文或恢复原语言？</summary>
+          <p>优先在第 1 步的游戏语言菜单中选择原语言。如果改过文件，彻底退出两个客户端，解除只读或锁定。刚改完就想撤销，可以把桌面备份复制回原位置，替换同名文件，再启动。</p>
+          <p>如果期间游戏已升级，请保留新版配置，对照备份只还原 B、C 两处的原值。A 行只有在本次新增时才移除。不要用旧文件覆盖新版本。</p>
+        </details>
+        <div class="refs">
+          <p>本文按游戏大厅文字判断是否生效，未验证对局语音。手动方法为社区经验，可能随客户端版本变化。</p>
+          <p>参考　<a href="https://www.leagueoflegends.com/en-us/news/game-updates/patch-13-22-notes/">Riot 语言设置</a>　<a href="https://www.reddit.com/r/leagueoflegends/comments/1f9et2w/">Windows 玩家教程</a>　<a href="https://support.apple.com/zh-cn/guide/mac-help/mchlp1342/mac">Mac 文件锁定</a></p>
+        </div>
+      </section>
+    </article>
+  </div>
+</main>
+<footer class="wrap"><p>星桥 Starbridge 为独立项目，与 Riot Games 无关联，也未获其背书。</p><a href="../">返回星桥首页 ↑</a></footer>
+</body></html>
