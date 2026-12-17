@@ -1,6 +1,6 @@
 [![星桥 Starbridge · 选哪张牌？下一件出什么？](cover.png)](https://yh5529.github.io/Starbridge/)
 
-<p align="center"><strong><a href="https://yh5529.github.io/Starbridge/">中文介绍与下载</a>　 · 　<a href="https://yh5529.github.io/Starbridge/#guide">使用指南</a>　 · 　<a href="https://github.com/yh5529/Starbridge/releases">更新日志</a></strong></p>
+<p align="center"><strong><a href="https://yh5529.github.io/Starbridge/">中文介绍与下载</a>　 · 　<a href="https://yh5529.github.io/Starbridge/#guide">使用指南</a>　 · 　<a href="https://yh5529.github.io/Starbridge/feedback/">玩家反馈</a>　 · 　<a href="https://github.com/yh5529/Starbridge/releases">更新日志</a></strong></p>
 
 ## 下载星桥
 
@@ -32,7 +32,9 @@
 
 **攻略与额度**　图鉴、识别和本地搭配无需密钥。T0/T1 评级和攻略路线需要自行导入攻略或配置[个人密钥](https://aramgg.com/zh-CN/api)。有密钥时进入海克斯对局，若缺少同补丁攻略，可能自动查询并消耗 2 点。重抽、点牌和买卖装备不会额外扣点。
 
-**隐私**　识别和推荐在本地完成，不代替玩家操作游戏。点牌预估默认关闭，可手动纠正，不保存点击坐标。[反馈问题](https://github.com/yh5529/Starbridge/issues)时请勿公开账号、密钥、日志或个人缓存。
+**玩家反馈**　[报告问题或提建议](https://yh5529.github.io/Starbridge/feedback/)。反馈通过 Google 表单发给星桥开发者，无需登录或填写邮箱，其他玩家看不到你的回复。请勿提交账号、密钥、联系方式或原始日志。
+
+**隐私**　识别和推荐在本地完成，不代替玩家操作游戏。点牌预估默认关闭，可手动纠正，不保存点击坐标。请勿公开账号、密钥、日志或个人缓存。
 
 ---
 

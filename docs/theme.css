@@ -75,3 +75,19 @@ footer a{white-space:nowrap}
   header .brand,header .links a{white-space:nowrap}
   header .links{font-size:12px;gap:9px}
 }
+.links .feedback-link{display:inline-flex;align-items:center;gap:7px;padding:6px 14px;border:1px solid #46716f;border-radius:8px;color:var(--ice);white-space:nowrap}
+.feedback-link svg{width:16px;height:16px}
+.links .feedback-link:hover,.feedback-invite a:hover{background:#173b41;text-decoration:none}
+.feedback-invite{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:28px;padding:26px 30px;border:1px solid #294956;border-radius:14px;background:linear-gradient(115deg,#102b36,#102033)}
+.feedback-invite h3{margin:0 0 4px}
+.feedback-invite p{font-size:15px;color:#b9cedf}
+.feedback-invite a{flex:none;border-radius:8px;border:1px solid #47716f;padding:9px 18px;font-weight:600}
+.mobile-release{display:none}
+@media(max-width:600px){
+  .release-link{display:none}
+  .mobile-release{display:inline}
+  .links .feedback-link{padding:6px 10px}
+  .feedback-invite{align-items:flex-start;flex-direction:column;padding:20px}
+}
+@media(max-width:390px){.feedback-link svg{display:none}}
+@media(max-width:350px){header nav.wrap{width:94%}.links .feedback-link{padding-inline:6px}}
