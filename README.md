@@ -10,16 +10,18 @@
 | --- | --- | --- |
 | Windows 11 x64 · 推荐 | [一键安装 EXE ↓](https://github.com/yh5529/Starbridge/releases/latest/download/Starbridge-windows-x64-setup.exe) | 双击安装，自动创建桌面和开始菜单快捷方式 |
 | Windows 11 x64 · 免安装 | [下载 ZIP ↓](https://github.com/yh5529/Starbridge/releases/latest/download/Starbridge-windows-x64-portable.zip) | 完整解压，运行 `Starbridge-Portable.exe` |
-| Mac · M 系列 | [下载 Apple Silicon DMG ↓](https://github.com/yh5529/Starbridge/releases/latest/download/Starbridge-aarch64-apple-darwin.dmg) | 将星桥拖到「应用程序」 |
-| Mac · Intel | [下载 Intel DMG ↓](https://github.com/yh5529/Starbridge/releases/latest/download/Starbridge-x86_64-apple-darwin.dmg) | 在「关于本机」里确认处理器型号 |
+| Mac · M 系列 | [下载 Apple Silicon DMG ↓](https://github.com/yh5529/Starbridge/releases/download/v0.1.6/Starbridge-aarch64-apple-darwin.dmg) | 将星桥拖到「应用程序」 |
+| Mac · Intel | [下载 Intel DMG ↓](https://github.com/yh5529/Starbridge/releases/download/v0.1.6/Starbridge-x86_64-apple-darwin.dmg) | 在「关于本机」里确认处理器型号 |
 
-[最新版发布页](https://github.com/yh5529/Starbridge/releases/latest) · [SHA-256 校验清单](https://github.com/yh5529/Starbridge/releases/latest/download/SHA256SUMS.txt)
+[全部版本](https://github.com/yh5529/Starbridge/releases) · [Windows 校验清单](https://github.com/yh5529/Starbridge/releases/latest/download/SHA256SUMS.txt) · [Mac v0.1.6 校验清单](https://github.com/yh5529/Starbridge/releases/download/v0.1.6/SHA256SUMS.txt)
 
 > Windows 可能提示“未知发布者”，无需安装测试证书。Mac 版使用临时签名，未经 Apple 公证。请核实下载来源，手动升级前先退出星桥。GitHub 自动生成的 Source code 压缩包只有介绍页和文档，请使用上面的安装包。
 
 ### Windows 安装与维护
 
 - 首次启动会检查游戏路径、客户端连接、WebView2 和中文 OCR。点牌预估默认关闭，可在引导中开启。
+- Windows v0.1.7 起，星桥会在对局外提醒全屏玩家。可以在引导或设置里选择「一键切换无边框」，确认后先备份再修改，下次进游戏生效。
+- 免安装版切换到安装版前，先从托盘退出旧版，无需先卸载。安装版会将识别到的旧版快捷方式指向新版，旧文件可自行选择保留或移到回收站。
 - 安装版和免安装版都会在空闲时检查更新。确认后自动下载、验签、安装并重启，保留已保存的设置和密钥。无需手动下载 `.sig` 文件。
 - 打开「设置 → 版本与数据」可以检查更新、重看引导、管理缓存和密钥，或卸载星桥。安装版也可从 Windows「已安装的应用」卸载，免安装版可退出后运行 `Uninstall-Portable.exe`。
 - 卸载时选「否」保留数据。选「是」会清除两版共享的设置、导入攻略、缓存、日志及凭据管理器中的星桥密钥。

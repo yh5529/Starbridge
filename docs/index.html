@@ -59,13 +59,14 @@
 </div>
 </section>
 <section id="download" class="wrap">
-<div class="heading"><h2>下载最新版</h2><a href="https://github.com/yh5529/Starbridge/releases/latest/download/SHA256SUMS.txt">SHA-256 校验清单 ↗</a></div>
+<div class="heading"><h2>下载最新版</h2><a href="https://github.com/yh5529/Starbridge/releases">全部版本 ↗</a></div>
 <div class="downloads">
 <a href="https://github.com/yh5529/Starbridge/releases/latest/download/Starbridge-windows-x64-setup.exe"><svg viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 1h10v10H1zm12 0h10v10H13zM1 13h10v10H1zm12 0h10v10H13z"/></svg><span>Windows 11<small>x64　·　一键安装 EXE</small></span><svg><use href="#down"/></svg></a>
-<a href="https://github.com/yh5529/Starbridge/releases/latest/download/Starbridge-aarch64-apple-darwin.dmg"><svg><use href="#mac"/></svg><span>Mac · M 系列<small>Apple Silicon　·　DMG</small></span><svg><use href="#down"/></svg></a>
-<a href="https://github.com/yh5529/Starbridge/releases/latest/download/Starbridge-x86_64-apple-darwin.dmg"><svg><use href="#mac"/></svg><span>Mac · Intel<small>x86_64　·　DMG</small></span><svg><use href="#down"/></svg></a>
+<a href="https://github.com/yh5529/Starbridge/releases/download/v0.1.6/Starbridge-aarch64-apple-darwin.dmg"><svg><use href="#mac"/></svg><span>Mac · M 系列<small>Apple Silicon　·　DMG</small></span><svg><use href="#down"/></svg></a>
+<a href="https://github.com/yh5529/Starbridge/releases/download/v0.1.6/Starbridge-x86_64-apple-darwin.dmg"><svg><use href="#mac"/></svg><span>Mac · Intel<small>x86_64　·　DMG</small></span><svg><use href="#down"/></svg></a>
 </div>
 <p class="note"><a href="https://github.com/yh5529/Starbridge/releases/latest/download/Starbridge-windows-x64-portable.zip">下载 Windows 免安装版 ZIP ↓</a>　完整解压后，双击 <code>Starbridge-Portable.exe</code>。</p>
+<p class="note">SHA-256 校验清单　<a href="https://github.com/yh5529/Starbridge/releases/latest/download/SHA256SUMS.txt">Windows ↗</a>　<a href="https://github.com/yh5529/Starbridge/releases/download/v0.1.6/SHA256SUMS.txt">Mac v0.1.6 ↗</a></p>
 <p class="note">手动升级前请先退出星桥。Windows 可能显示“未知发布者”，无需安装测试证书。Mac 版使用临时签名，未经 Apple 公证。请核对来源和校验值。</p>
 </section>
 <section id="guide" class="wrap">
@@ -77,7 +78,8 @@
 <article><i>03</i><h3>看下一件，继续打</h3><p>选完牌、买卖装备或阵亡时，出装条会自动出现。满六格优先考虑合成，有明确收益才建议换装。</p></article>
 </div>
 <details open><summary>需要 API Key 吗？</summary><p>图鉴、识别和本地搭配无需密钥。要看 T0/T1 评级和攻略路线，可以导入本地攻略，或配置自己的 <a href="https://aramgg.com/zh-CN/api">aramgg.com 密钥 ↗</a>。同补丁优先读缓存。实际进入海克斯对局且缺少攻略时可能自动查询，每次消耗 2 点。重抽、点牌和买卖装备不消耗点数。</p></details>
-<details><summary>Windows 怎么安装？</summary><p>双击下载的安装包。星桥会自动启动，并在桌面和开始菜单创建快捷方式。首次引导会检查 WebView2、简体中文 OCR、游戏目录和客户端连接。建议将游戏设为无边框窗口。</p></details>
+<details><summary>Windows 怎么安装？</summary><p>双击下载的安装包。星桥会自动启动，并在桌面和开始菜单创建快捷方式。首次引导会检查 WebView2、简体中文 OCR、游戏目录和客户端连接。从免安装版切换时，先从托盘退出旧版，直接运行安装包即可。已保存的设置和密钥会保留。</p></details>
+<details><summary>Windows 游戏里看不到悬浮窗？</summary><p>全屏可能遮挡悬浮窗。Windows v0.1.7 起，星桥会在对局外提醒你。游戏未运行时，在星桥设置中点击「一键切换无边框」，确认后星桥会备份原配置，下次进游戏生效。对局中也可以按 Esc → 视频 → 窗口模式 → 无边框。</p></details>
 <details><summary>Windows 怎么更新？</summary><p>安装版和免安装版都会在空闲时检查新版。确认更新后，星桥会下载并校验安装包，自动重启，保留已保存的设置和密钥。也可以在「设置 → 版本与数据」里手动检查更新或关闭自动检查。</p></details>
 <details><summary>卸载 Windows 版会清除我的数据吗？</summary><p>在「设置 → 版本与数据」中选择「卸载星桥」。安装版也可从 Windows「已安装的应用」卸载，免安装版可退出后运行 <code>Uninstall-Portable.exe</code>。选「否」仅移除程序。选「是」会清除两版共享的设置、攻略、缓存、日志和凭据管理器中的星桥密钥。</p></details>
 <details><summary>Mac 选哪个包？需要哪些权限？</summary><p>从苹果菜单打开「关于本机」。芯片为 Apple M 系列请选 M 系列，处理器为 Intel 请选 Intel。打开 DMG，把星桥拖到「应用程序」。在「系统设置 → 隐私与安全性」中允许屏幕录制并重启星桥。只有点牌预估需要辅助功能权限。升级后可能需要重新授权。若开局时游戏没有自动切到前台，可点 Dock 里的对局图标。</p></details>
