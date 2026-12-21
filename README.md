@@ -4,16 +4,16 @@
 
 ## 下载星桥
 
-适用于 **NA 简中客户端 · 海克斯大乱斗**。选好系统就能直接下载最新版，无需登录。
+适用于 **NA 简中客户端 · 海克斯大乱斗**。Windows v0.1.9 · macOS v0.1.8。选择系统即可下载，无需登录。
 
 | 系统 | 安装包 | 怎么用 |
 | --- | --- | --- |
 | Windows 11 x64 · 推荐 | [一键安装 EXE ↓](https://github.com/yh5529/Starbridge/releases/latest/download/Starbridge-windows-x64-setup.exe) | 双击安装，自动创建桌面和开始菜单快捷方式 |
 | Windows 11 x64 · 免安装 | [下载 ZIP ↓](https://github.com/yh5529/Starbridge/releases/latest/download/Starbridge-windows-x64-portable.zip) | 完整解压，运行 `Starbridge-Portable.exe` |
-| Mac · M 系列 | [下载 Apple Silicon DMG ↓](https://github.com/yh5529/Starbridge/releases/download/v0.1.6/Starbridge-aarch64-apple-darwin.dmg) | 将星桥拖到「应用程序」 |
-| Mac · Intel | [下载 Intel DMG ↓](https://github.com/yh5529/Starbridge/releases/download/v0.1.6/Starbridge-x86_64-apple-darwin.dmg) | 在「关于本机」里确认处理器型号 |
+| Mac · M 系列 | [下载 Apple Silicon DMG ↓](https://github.com/yh5529/Starbridge/releases/download/v0.1.8/Starbridge-aarch64-apple-darwin.dmg) | 将星桥拖到「应用程序」 |
+| Mac · Intel | [下载 Intel DMG ↓](https://github.com/yh5529/Starbridge/releases/download/v0.1.8/Starbridge-x86_64-apple-darwin.dmg) | 在「关于本机」里确认处理器型号 |
 
-[全部版本](https://github.com/yh5529/Starbridge/releases) · [Windows 校验清单](https://github.com/yh5529/Starbridge/releases/latest/download/SHA256SUMS.txt) · [Mac v0.1.6 校验清单](https://github.com/yh5529/Starbridge/releases/download/v0.1.6/SHA256SUMS.txt)
+[全部版本](https://github.com/yh5529/Starbridge/releases) · [Windows 校验清单](https://github.com/yh5529/Starbridge/releases/latest/download/SHA256SUMS.txt) · [Mac v0.1.8 校验清单](https://github.com/yh5529/Starbridge/releases/download/v0.1.8/SHA256SUMS.txt)
 
 > Windows 可能提示“未知发布者”，无需安装测试证书。Mac 版使用临时签名，未经 Apple 公证。请核实下载来源，手动升级前先退出星桥。GitHub 自动生成的 Source code 压缩包只有介绍页和文档，请使用上面的安装包。
 
@@ -32,7 +32,7 @@
 
 1. **进入游戏前**　启动星桥，等底部显示 NA 数据版本。Mac 需要允许录屏并重启星桥，Windows 需要 WebView2 和简体中文 OCR 组件。
 2. **选牌时**　共同推荐只看一次，每张牌下方分别看收益和装备联动。可以手动记录，也可以在设置里开启「按点牌预估出装」。Mac 点牌预估需要辅助功能权限。
-3. **选完牌后**　星桥会根据英雄、强化和装备更新流派。出装条自动出现并收起，鼠标可以穿透。满六格时优先考虑合成，有明确收益才建议换装。
+3. **选完牌后**　星桥会根据英雄、强化和装备更新流派。出装条自动出现并收起，鼠标可以穿透。Windows 可在「核心出装」开启免费的智能出装，自动匹配或手动锁定流派。
 
 | 快捷操作 | Windows | Mac |
 | --- | --- | --- |
@@ -40,7 +40,7 @@
 | 切换鼠标穿透 | Alt + Z | Option + Z |
 | 查看搭配 | Ctrl + Shift + X | Option + Shift + S |
 
-**攻略与额度**　图鉴、识别和本地搭配无需密钥。T0/T1 评级和攻略路线需要自行导入攻略或配置[个人密钥](https://aramgg.com/zh-CN/api)。有密钥时进入海克斯对局，若缺少同补丁攻略，可能自动查询并消耗 2 点。重抽、点牌和买卖装备不会额外扣点。
+**攻略与额度**　图鉴、识别和 Windows 智能出装无需密钥。T0/T1 评级和攻略路线需要自行导入攻略或配置[个人密钥（图解教程）](https://yh5529.github.io/Starbridge/aramgg/)。有密钥时进入海克斯对局，若缺少同补丁攻略，可能自动查询并消耗 2 点。重抽、点牌和买卖装备不会额外扣点。
 
 **玩家反馈**　[报告问题或提建议](https://yh5529.github.io/Starbridge/feedback/)。反馈通过 Google 表单发给星桥开发者，无需登录或填写邮箱，其他玩家看不到你的回复。请勿提交账号、密钥、联系方式或原始日志。
 

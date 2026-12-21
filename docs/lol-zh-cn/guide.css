@@ -22,11 +22,11 @@ article{min-width:0;color:#bfd1e1;overflow-wrap:anywhere}
 article p,details p,.changes li{font-size:16px;line-height:1.92;color:inherit}
 article p+p,.snippet+p,.changes,.mac p,.windows p{margin-top:13px}
 b,strong,h2,summary{color:#eff9ff}
-.hint,.success{border-left:3px solid #e1b874;background:#24252a;border-radius:0 9px 9px 0;margin-top:20px;padding:15px 19px;font-size:15px}
+.hint,.success{border-left:3px solid var(--gold);background:#24252a;border-radius:0 9px 9px 0;margin-top:20px;padding:15px 19px;font-size:15px}
 .hint strong{color:#ffdc9e}
 .success{border-color:var(--ice);background:#10272f}
 .success strong{color:var(--ice)}
-.platform{display:inline-flex;gap:4px;padding:4px;background:#101f2e;border:1px solid #2d4355;border-radius:12px;max-width:100%}
+.platform{display:inline-flex;gap:4px;padding:4px;background:#0d1621;border:1px solid #2d4355;border-radius:12px;max-width:100%}
 button{cursor:pointer;font:inherit;font-weight:600;font-size:14px;line-height:1.6;color:var(--ice);border-radius:8px;background:#17363e;border:1px solid #305459;padding:7px 12px}
 button:hover{border-color:var(--ice)}
 .platform button{padding:8px 23px;display:flex;align-items:center;justify-content:center;gap:9px;color:#b4c7d9;border-color:transparent;background:none;font-size:16px}
@@ -35,7 +35,7 @@ button[aria-pressed=true]{color:#0d3337;background:var(--ice)}
 .platform button:hover{box-shadow:inset 0 0 0 1px #88f4df80}
 code,kbd{font-family:ui-monospace,"SFMono-Regular",Consolas,monospace;color:#bee8ed;font-size:.93em}
 kbd{padding:.15em .38em;border:1px solid #425465;border-radius:5px;background:#172634;font-size:14px;color:white}
-.snippet{margin:13px 0 19px;padding:12px 13px 12px 18px;display:flex;align-items:center;gap:14px;justify-content:space-between;border:1px solid #2b4253;background:#0f1e2c;border-radius:10px}
+.snippet{margin:13px 0 19px;padding:12px 13px 12px 18px;display:flex;align-items:center;gap:14px;justify-content:space-between;border:1px solid var(--line);background:#0d1621;border-radius:10px}
 .snippet code{font-size:14px;user-select:all;line-height:1.7}
 button[data-copy]{flex:none;min-width:6.6em}
 #locale{color:var(--ice);font-weight:600}

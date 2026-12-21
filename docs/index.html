@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#091722">
+<meta name="theme-color" content="#090f18">
 <title>星桥 Starbridge · 海克斯大乱斗桌面助手</title>
 <meta name="description" content="适用于 NA 简中客户端的海克斯大乱斗桌面助手。在游戏里看选牌差异、流派搭配和下一件装备。下载 Windows 或 macOS 版。">
 <meta property="og:title" content="星桥 Starbridge · 海克斯大乱斗助手">
@@ -20,7 +20,7 @@
 <header><nav class="wrap" aria-label="星桥">
 <a class="brand" href="./"><img src="star.png" alt="" width="42" height="42">星桥 <span>Starbridge</span></a>
 <div class="links">
-<a href="lol-zh-cn/">美服改中文</a><a href="#guide">使用指南</a>
+<a href="lol-zh-cn/">美服改中文</a><a href="aramgg/">领取密钥</a><a class="guide-link" href="#guide">使用指南</a>
 <a class="release-link" href="https://github.com/yh5529/Starbridge/releases">更新日志 ↗</a>
 <a class="feedback-link" href="feedback/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-8l-6 4zM7 9h10M7 13h6"/></svg>反馈</a>
 </div></nav></header>
@@ -30,54 +30,36 @@
 <div class="intro">
 <p class="label"><svg><use href="#star"/></svg> 海克斯大乱斗助手 <b>／</b> NA 简中</p>
 <h1>选哪张牌？<br><em>下一件出什么？</em></h1>
-<p class="lead">在游戏里直接看海克斯的收益差异。星桥根据你选的强化和已购装备，实时更新出装建议。</p>
+<p class="lead">选牌时看搭配，买卖装备后看下一件。Windows 新增智能出装，想让璐璐打输出？锁定 AP 就行。</p>
 <a class="cta" href="#download"><svg><use href="#down"/></svg>下载星桥</a><span class="support">Windows &amp; macOS</span>
 </div>
-<figure>
-<div class="hud">
-<div class="row"><span><svg><use href="#star"/></svg> 共同推荐</span><strong>千变者贾修</strong><small>俄洛伊</small></div>
-<div class="cards">
-<div class="power">
-<small>T0</small>
-<svg viewBox="0 0 72 72" aria-hidden="true"><path d="M22 48 49 13l10-2-1 12-32 29m-3-2-12 12m7-20 14 14m-11-3-6 6"/><path class="shine" d="M38 34 56 15M14 18l2 6 6 2-6 2-2 6-2-6-6-2 6-2ZM48 44l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z"/></svg>
-<b>战争交响乐</b><span>持续普攻</span>
-</div>
-<div class="guard">
-<small>T1</small>
-<svg viewBox="0 0 72 72" aria-hidden="true"><path d="m36 8 22 10v15Q56 51 36 63 16 51 14 33V18Zm0 7 15 7v11q-1 12-15 22-14-10-15-22V22Z"/><path class="shine" d="m36 21 3 10 9 3-9 3-3 10-3-10-9-3 9-3Z"/></svg>
-<b>你摸不到</b><span>开大防护</span>
-</div>
-<div class="spell">
-<small>T1</small>
-<svg viewBox="0 0 72 72" aria-hidden="true"><path d="M14 38a22 22 0 0 1 40-15l-11-1m11 1 2-12M58 34a22 22 0 0 1-40 15l11 1m-11-1-2 12"/><path class="shine" d="m42 16-17 22 10-1-6 19 18-23-10 2Z"/></svg>
-<b>终极唤醒</b><span>开大刷新技能</span>
-</div>
-</div>
-</div>
-<figcaption>选牌示意　·　评级与装备以当前攻略和对局为准</figcaption>
+<figure class="showcase">
+<img id="demo" src="builds/auto.png" width="426" height="610" alt="自动模式下的核心出装示例">
+<figcaption>切换流派，预览 Windows 版出装页</figcaption>
+<div class="modes" role="group" aria-label="流派截图预览"><button type="button" data-id="auto" data-tint="#0ac8b9" aria-pressed="true">自动</button><button type="button" data-id="ap" data-tint="#a78bfa" aria-pressed="false">AP</button><button type="button" data-id="ad" data-tint="#f08c55" aria-pressed="false">AD</button><button type="button" data-id="as" data-tint="#f3c969" aria-pressed="false">攻速</button><button type="button" data-id="tank" data-tint="#4fd1a5" aria-pressed="false">坦克</button><button type="button" data-id="sup" data-tint="#5eead4" aria-pressed="false">辅助</button></div>
 </figure>
 </div>
 </section>
 <section id="download" class="wrap">
 <div class="heading"><h2>下载最新版</h2><a href="https://github.com/yh5529/Starbridge/releases">全部版本 ↗</a></div>
 <div class="downloads">
-<a href="https://github.com/yh5529/Starbridge/releases/latest/download/Starbridge-windows-x64-setup.exe"><svg viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 1h10v10H1zm12 0h10v10H13zM1 13h10v10H1zm12 0h10v10H13z"/></svg><span>Windows 11<small>x64　·　一键安装 EXE</small></span><svg><use href="#down"/></svg></a>
-<a href="https://github.com/yh5529/Starbridge/releases/download/v0.1.6/Starbridge-aarch64-apple-darwin.dmg"><svg><use href="#mac"/></svg><span>Mac · M 系列<small>Apple Silicon　·　DMG</small></span><svg><use href="#down"/></svg></a>
-<a href="https://github.com/yh5529/Starbridge/releases/download/v0.1.6/Starbridge-x86_64-apple-darwin.dmg"><svg><use href="#mac"/></svg><span>Mac · Intel<small>x86_64　·　DMG</small></span><svg><use href="#down"/></svg></a>
+<a href="https://github.com/yh5529/Starbridge/releases/latest/download/Starbridge-windows-x64-setup.exe"><svg viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 1h10v10H1zm12 0h10v10H13zM1 13h10v10H1zm12 0h10v10H13z"/></svg><span>Windows 11<small>v0.1.9 · x64 安装包</small></span><svg><use href="#down"/></svg></a>
+<a href="https://github.com/yh5529/Starbridge/releases/download/v0.1.8/Starbridge-aarch64-apple-darwin.dmg"><svg><use href="#mac"/></svg><span>Mac · M 系列<small>v0.1.8 · Apple Silicon</small></span><svg><use href="#down"/></svg></a>
+<a href="https://github.com/yh5529/Starbridge/releases/download/v0.1.8/Starbridge-x86_64-apple-darwin.dmg"><svg><use href="#mac"/></svg><span>Mac · Intel<small>v0.1.8 · Intel DMG</small></span><svg><use href="#down"/></svg></a>
 </div>
 <p class="note"><a href="https://github.com/yh5529/Starbridge/releases/latest/download/Starbridge-windows-x64-portable.zip">下载 Windows 免安装版 ZIP ↓</a>　完整解压后，双击 <code>Starbridge-Portable.exe</code>。</p>
-<p class="note">SHA-256 校验清单　<a href="https://github.com/yh5529/Starbridge/releases/latest/download/SHA256SUMS.txt">Windows ↗</a>　<a href="https://github.com/yh5529/Starbridge/releases/download/v0.1.6/SHA256SUMS.txt">Mac v0.1.6 ↗</a></p>
+<p class="note">SHA-256 校验清单　<a href="https://github.com/yh5529/Starbridge/releases/latest/download/SHA256SUMS.txt">Windows ↗</a>　<a href="https://github.com/yh5529/Starbridge/releases/download/v0.1.8/SHA256SUMS.txt">Mac v0.1.8 ↗</a></p>
 <p class="note">手动升级前请先退出星桥。Windows 可能显示“未知发布者”，无需安装测试证书。Mac 版使用临时签名，未经 Apple 公证。请核对来源和校验值。</p>
 </section>
 <section id="guide" class="wrap">
 <h2>第一局，怎么用？</h2>
-<p class="note">游戏里还是英文或繁体？<a href="lol-zh-cn/">查看美服 LOL 简体中文设置图解 · Windows 与 Mac →</a></p>
+<p class="note"><a href="lol-zh-cn/">美服改简体中文图解 →</a>　 <a href="aramgg/">免费领取 aramgg 密钥图解 →</a></p>
 <div class="steps">
 <article><i>01</i><h3>装好后，留在后台</h3><p>打开星桥，等底部显示 NA 数据版本，再进入海克斯大乱斗。选牌时浮窗自动出现，切出游戏时隐藏。</p></article>
 <article><i>02</i><h3>看差异，记录选择</h3><p>多张牌适合的装备只显示一次。手动记录已选，或开启「按点牌预估出装」。预估只影响本局浮窗，可以移除。</p></article>
-<article><i>03</i><h3>看下一件，继续打</h3><p>选完牌、买卖装备或阵亡时，出装条会自动出现。满六格优先考虑合成，有明确收益才建议换装。</p></article>
+<article><i>03</i><h3>看下一件，继续打</h3><p>选完牌、买卖装备或阵亡时，出装条会自动出现。Windows 版满格且建议保留现装时，提示会在约 3 秒后收起。</p></article>
 </div>
-<details open><summary>需要 API Key 吗？</summary><p>图鉴、识别和本地搭配无需密钥。要看 T0/T1 评级和攻略路线，可以导入本地攻略，或配置自己的 <a href="https://aramgg.com/zh-CN/api">aramgg.com 密钥 ↗</a>。同补丁优先读缓存。实际进入海克斯对局且缺少攻略时可能自动查询，每次消耗 2 点。重抽、点牌和买卖装备不消耗点数。</p></details>
+<details open><summary>需要 API Key 吗？</summary><p>图鉴、识别和 Windows 智能出装都无需密钥。在「核心出装」点「开启智能出装（免费）」即可。要看 T0/T1 评级和攻略路线，可以导入本地攻略，或配置自己的 <a href="aramgg/">aramgg.com 密钥（看图领取） →</a>。同补丁优先读缓存。实际进入海克斯对局且缺少攻略时可能自动查询，每次消耗 2 点。重抽、点牌和买卖装备不消耗点数。</p></details>
 <details><summary>Windows 怎么安装？</summary><p>双击下载的安装包。星桥会自动启动，并在桌面和开始菜单创建快捷方式。首次引导会检查 WebView2、简体中文 OCR、游戏目录和客户端连接。从免安装版切换时，先从托盘退出旧版，直接运行安装包即可。已保存的设置和密钥会保留。</p></details>
 <details><summary>Windows 游戏里看不到悬浮窗？</summary><p>全屏可能遮挡悬浮窗。Windows v0.1.7 起，星桥会在对局外提醒你。游戏未运行时，在星桥设置中点击「一键切换无边框」，确认后星桥会备份原配置，下次进游戏生效。对局中也可以按 Esc → 视频 → 窗口模式 → 无边框。</p></details>
 <details><summary>Windows 怎么更新？</summary><p>安装版和免安装版都会在空闲时检查新版。确认更新后，星桥会下载并校验安装包，自动重启，保留已保存的设置和密钥。也可以在「设置 → 版本与数据」里手动检查更新或关闭自动检查。</p></details>
@@ -92,4 +74,4 @@
 </section>
 </main>
 <footer class="wrap"><p>星桥 Starbridge 为独立项目，与 Riot Games 无关联，也未获其背书。</p><a class="mobile-release" href="https://github.com/yh5529/Starbridge/releases">更新日志 ↗</a><a href="https://github.com/yh5529/Starbridge">GitHub ↗</a></footer>
-</body></html>
+<script src="preview.js"></script></body></html>
