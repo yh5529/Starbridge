@@ -4,16 +4,16 @@
 
 ## 下载星桥
 
-适用于 **NA 简中客户端 · 海克斯大乱斗**。Windows v0.1.10 · macOS v0.1.8。选择系统即可下载，无需登录。
+适用于 **NA 简中客户端 · 海克斯大乱斗**。Windows v0.1.10 · [macOS v0.1.10](https://github.com/yh5529/Starbridge/releases/tag/v0.1.10-macos)（macOS 12.3 及以上）。选择系统即可下载，无需登录。
 
 | 系统 | 安装包 | 怎么用 |
 | --- | --- | --- |
 | Windows 11 x64 · 推荐 | [一键安装 EXE ↓](https://github.com/yh5529/Starbridge/releases/latest/download/Starbridge-windows-x64-setup.exe) | 双击安装，自动创建桌面和开始菜单快捷方式 |
 | Windows 11 x64 · 免安装 | [下载 ZIP ↓](https://github.com/yh5529/Starbridge/releases/latest/download/Starbridge-windows-x64-portable.zip) | 完整解压，运行 `Starbridge-Portable.exe` |
-| Mac · M 系列 | [下载 Apple Silicon DMG ↓](https://github.com/yh5529/Starbridge/releases/download/v0.1.8/Starbridge-aarch64-apple-darwin.dmg) | 将星桥拖到「应用程序」 |
-| Mac · Intel | [下载 Intel DMG ↓](https://github.com/yh5529/Starbridge/releases/download/v0.1.8/Starbridge-x86_64-apple-darwin.dmg) | 在「关于本机」里确认处理器型号 |
+| Mac · M 系列 | [下载 Apple Silicon DMG ↓](https://github.com/yh5529/Starbridge/releases/download/v0.1.10-macos/Starbridge-aarch64-apple-darwin.dmg) | 将星桥拖到「应用程序」 |
+| Mac · Intel | [下载 Intel DMG ↓](https://github.com/yh5529/Starbridge/releases/download/v0.1.10-macos/Starbridge-x86_64-apple-darwin.dmg) | 在「关于本机」里确认处理器型号 |
 
-[全部版本](https://github.com/yh5529/Starbridge/releases) · [Windows 校验清单](https://github.com/yh5529/Starbridge/releases/latest/download/SHA256SUMS.txt) · [Mac v0.1.8 校验清单](https://github.com/yh5529/Starbridge/releases/download/v0.1.8/SHA256SUMS.txt)
+[全部版本](https://github.com/yh5529/Starbridge/releases) · [Windows 校验清单](https://github.com/yh5529/Starbridge/releases/latest/download/SHA256SUMS.txt) · [Mac v0.1.10 校验清单](https://github.com/yh5529/Starbridge/releases/download/v0.1.10-macos/SHA256SUMS.txt)
 
 > Windows 可能提示“未知发布者”，无需安装测试证书。Mac 版使用临时签名，未经 Apple 公证。请核实下载来源，手动升级前先退出星桥。GitHub 自动生成的 Source code 压缩包只有介绍页和文档，请使用上面的安装包。
 
